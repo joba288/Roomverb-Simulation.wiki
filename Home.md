@@ -25,3 +25,4 @@ It models:
 - Moving sources in the room
 - Changing room size
 
+This uses cglm, FFMPEG and raylib.
