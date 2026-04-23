@@ -8,11 +8,11 @@ This project is a geometric acoustics simulation tool that:
 
 It models:
 
-Distance attenuation
-Frequency-dependent absorption
-Surface scattering
-Air absorption
-Multi-band energy propagation
+- Distance attenuation
+- Frequency-dependent absorption
+- Surface scattering
+- Air absorption
+- Multi-band energy propagation
 
 ## Still to implement:
 - Stereo rendering (currently mono)
